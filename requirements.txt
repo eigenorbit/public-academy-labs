@@ -1,8 +1,8 @@
 # Exact versions the labs were made with (Python 3.13).
-# eigenkit 1.4 is needed (1.3 lacks the reservoir and readout tools); pin the final 1.4.0 once released.
+# eigenkit 1.4 is needed (1.3 lacks the reservoir and readout tools).
 # Transpilation, fake-device calibrations and simulator results depend on these
 # versions, so keep them pinned to reproduce the published numbers.
-eigenkit[qml,pennylane,qiskit,iqm,qulacs,qsim,benchmark,viz,router]==1.4.0rc2
+eigenkit[qml,pennylane,qiskit,iqm,qulacs,qsim,benchmark,viz,router]==1.4.0
 eigenorbit-router-client==0.4.1
 numpy==2.5.4
 scipy==1.18.1
