@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+*.json.tmp
+my_*_kernel_*.json
+
+# Files the notebooks download or write when they run
+notebooks/Database.csv
+notebooks/Tetuan City power consumption.csv
+notebooks/*.eigenkit

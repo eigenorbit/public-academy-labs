@@ -1,0 +1,25 @@
+# Exact versions the labs were made with (Python 3.13).
+# eigenkit 1.4 is needed (1.3 lacks the reservoir and readout tools); pin the final 1.4.0 once released.
+# Transpilation, fake-device calibrations and simulator results depend on these
+# versions, so keep them pinned to reproduce the published numbers.
+eigenkit[qml,pennylane,qiskit,iqm,qulacs,qsim,benchmark,viz,router]==1.4.0rc2
+eigenorbit-router-client==0.4.1
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+torch==2.14.1
+qiskit==2.1.2
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.45.1
+iqm-client[qiskit]==35.0.3
+ibm-platform-services==0.77.1
+ibm-cloud-sdk-core==3.28.0
+pennylane==0.45.1
+qulacs==0.6.14
+qsimcirq==0.22.1
+cirq-core==1.7.0
+jupyterlab
+nbconvert
+ipykernel
