@@ -20,7 +20,7 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-In Google Colab, open a notebook with the badge above and run its first cell: it installs everything the lab needs and restarts the session. Then carry on from the next cell.
+In Google Colab, open a notebook with the badge above and run its first cell: it installs everything the lab needs. In lab 26 it also restarts the session: carry on from the next cell.
 
 Labs 47 and 48 download their data from the UCI Machine Learning Repository on first run and check it by SHA-256. The last part of each lab runs on a real quantum computer through [EigenOrbit Router](https://router.eigenorbit.com). It is optional and off by default. Your EigenOrbit Academy account is also your Router account and already has free welcome credits, $5, or $20 with an academic email: sign in, create an API key and set it as `EIGENORBIT_ROUTER_API_KEY`. Without a key, the notebooks use a fake device.
 
